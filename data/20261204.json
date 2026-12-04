@@ -9662,5 +9662,88 @@
         "main_force": -143.2
       }
     ]
+  },
+  {
+    "date": "20261204",
+    "time": "1424",
+    "timestamp": "2026-12-04T14:24:06.417221",
+    "wind_fund": {
+      "机构": 0,
+      "大户": 0,
+      "中户": 0,
+      "散户": 0
+    },
+    "concepts": [
+      {
+        "name": "银行",
+        "change_pct": 0.01,
+        "main_force": 3.6
+      },
+      {
+        "name": "电网设备",
+        "change_pct": -2.87,
+        "main_force": -6.9
+      },
+      {
+        "name": "机器人概念",
+        "change_pct": -3.55,
+        "main_force": -8.0
+      },
+      {
+        "name": "半导体材料",
+        "change_pct": -3.17,
+        "main_force": -14.2
+      },
+      {
+        "name": "创新药",
+        "change_pct": -2.45,
+        "main_force": -17.2
+      },
+      {
+        "name": "半导体概念",
+        "change_pct": -1.95,
+        "main_force": -32.3
+      },
+      {
+        "name": "MLCC",
+        "change_pct": -4.06,
+        "main_force": -33.0
+      },
+      {
+        "name": "AI应用",
+        "change_pct": -2.69,
+        "main_force": -53.2
+      },
+      {
+        "name": "存储芯片",
+        "change_pct": -2.29,
+        "main_force": -59.3
+      },
+      {
+        "name": "先进封装",
+        "change_pct": -3.17,
+        "main_force": -61.3
+      },
+      {
+        "name": "有色金属",
+        "change_pct": -4.21,
+        "main_force": -65.6
+      },
+      {
+        "name": "算力概念",
+        "change_pct": -2.88,
+        "main_force": -85.0
+      },
+      {
+        "name": "光通信",
+        "change_pct": -4.03,
+        "main_force": -138.5
+      },
+      {
+        "name": "PCB",
+        "change_pct": -4.37,
+        "main_force": -143.2
+      }
+    ]
   }
 ]
