@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T14:09:09.944140",
+  "timestamp": "2026-12-09T14:11:09.969280",
   "total": 0,
   "success": 0,
   "has_fund_flow": 0,
@@ -15,8 +15,8 @@
     "last_close": 0.0,
     "change": 0.0,
     "change_pct": 0.0,
-    "main_force": -14361675264.0,
+    "main_force": -14471808000.0,
     "has_fund_flow": true,
-    "timestamp": "2026-12-09T14:09:09.943043"
+    "timestamp": "2026-12-09T14:11:09.968169"
   }
 }
