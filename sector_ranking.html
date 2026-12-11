@@ -327,8 +327,8 @@ body {
   </div>
 
   <div class="status-bar">
-    <span><span class="live-dot"></span>数据更新: 09:34:05 <span style="color:#feca57;font-size:11px"></span></span>
-    <span class="next-time">下次更新: 09:36</span>
+    <span><span class="live-dot"></span>数据更新: 09:36:07 <span style="color:#feca57;font-size:11px"></span></span>
+    <span class="next-time">下次更新: 09:38</span>
   </div>
 
   <div class="history-note" id="historyNote">
@@ -340,30 +340,30 @@ body {
     <div class="fund-grid" id="fundGrid">
       <div class="fund-item">
         <div class="label">机构资金</div>
-        <div class="amount in">+1203532637.0亿</div>
+        <div class="amount out">-343019358.0亿</div>
         <div class="fund-bar">
-          <div class="fund-bar-inner" style="width: 100.0%; background: #ff4757;"></div>
+          <div class="fund-bar-inner" style="width: 22.992421369498583%; background: #2ed573;"></div>
         </div>
       </div>
       <div class="fund-item">
         <div class="label">主力资金</div>
-        <div class="amount in">+644154361.0亿</div>
+        <div class="amount out">-1491880096.0亿</div>
         <div class="fund-bar">
-          <div class="fund-bar-inner" style="width: 53.52196867761385%; background: #ff6348;"></div>
+          <div class="fund-bar-inner" style="width: 100.0%; background: #2ed573;"></div>
         </div>
       </div>
       <div class="fund-item">
         <div class="label">大户资金</div>
-        <div class="amount in">+1073917409.0亿</div>
+        <div class="amount out">-518032003.0亿</div>
         <div class="fund-bar">
-          <div class="fund-bar-inner" style="width: 89.23043513609345%; background: #feca57;"></div>
+          <div class="fund-bar-inner" style="width: 34.723434167996295%; background: #2ed573;"></div>
         </div>
       </div>
       <div class="fund-item">
         <div class="label">散户资金</div>
-        <div class="amount in">+235139081.0亿</div>
+        <div class="amount out">-574159849.0亿</div>
         <div class="fund-bar">
-          <div class="fund-bar-inner" style="width: 19.537407941518083%; background: #48dbfb;"></div>
+          <div class="fund-bar-inner" style="width: 38.485656490721084%; background: #2ed573;"></div>
         </div>
       </div>
     </div>
@@ -566,12 +566,12 @@ body {
 <script>
 // 历史数据存储
 const historyData = {};
-historyData['20261211'] = {"date": "20261211", "time": "0934", "timestamp": "2026-12-11T09:34:05.742064", "wind_fund": {"机构": 1203532637.0, "大户": 644154361.0, "中户": 1073917409.0, "散户": 235139081.0}, "concepts": [{"name": "银行", "change_pct": -0.08, "main_force": -0.0}, {"name": "机器人概念", "change_pct": -2.27, "main_force": -1.0}, {"name": "电网设备", "change_pct": -1.66, "main_force": -1.0}, {"name": "创新药", "change_pct": -1.43, "main_force": -1.4}, {"name": "半导体材料", "change_pct": -3.63, "main_force": -1.7}, {"name": "MLCC", "change_pct": -3.12, "main_force": -2.3}, {"name": "AI应用", "change_pct": -1.44, "main_force": -5.9}, {"name": "有色金属", "change_pct": -2.94, "main_force": -9.1}, {"name": "先进封装", "change_pct": -3.33, "main_force": -9.8}, {"name": "PCB", "change_pct": -3.14, "main_force": -11.5}, {"name": "存储芯片", "change_pct": -3.48, "main_force": -15.5}, {"name": "半导体概念", "change_pct": -3.31, "main_force": -16.2}, {"name": "算力概念", "change_pct": -2.01, "main_force": -18.0}, {"name": "光通信", "change_pct": -3.77, "main_force": -19.5}]};
+historyData['20261211'] = {"date": "20261211", "time": "0936", "timestamp": "2026-12-11T09:36:07.196646", "wind_fund": {"机构": -343019358.0, "大户": -1491880096.0, "中户": -518032003.0, "散户": -574159849.0}, "concepts": [{"name": "银行", "change_pct": -0.08, "main_force": -0.0}, {"name": "机器人概念", "change_pct": -2.27, "main_force": -1.0}, {"name": "电网设备", "change_pct": -1.66, "main_force": -1.0}, {"name": "创新药", "change_pct": -1.43, "main_force": -1.4}, {"name": "半导体材料", "change_pct": -3.63, "main_force": -1.7}, {"name": "MLCC", "change_pct": -3.12, "main_force": -2.3}, {"name": "AI应用", "change_pct": -1.44, "main_force": -5.9}, {"name": "有色金属", "change_pct": -2.94, "main_force": -9.1}, {"name": "先进封装", "change_pct": -3.33, "main_force": -9.8}, {"name": "PCB", "change_pct": -3.14, "main_force": -11.5}, {"name": "存储芯片", "change_pct": -3.48, "main_force": -15.5}, {"name": "半导体概念", "change_pct": -3.31, "main_force": -16.2}, {"name": "算力概念", "change_pct": -2.01, "main_force": -18.0}, {"name": "光通信", "change_pct": -3.77, "main_force": -19.5}]};
 historyData['20261210'] = {"date": "20261210", "time": "1500", "timestamp": "2026-12-10T15:00:09.158089", "wind_fund": {"机构": 41366125542.0, "大户": 14798101487.0, "中户": -6224573093.0, "散户": -4166360070.0}, "concepts": [{"name": "半导体概念", "change_pct": 1.78, "main_force": 95.8}, {"name": "存储芯片", "change_pct": 2.08, "main_force": 92.3}, {"name": "先进封装", "change_pct": 1.59, "main_force": 66.5}, {"name": "光通信", "change_pct": 1.5, "main_force": 26.7}, {"name": "算力概念", "change_pct": 1.16, "main_force": 22.3}, {"name": "PCB", "change_pct": 1.52, "main_force": 19.9}, {"name": "半导体材料", "change_pct": 4.02, "main_force": 16.9}, {"name": "AI应用", "change_pct": 1.94, "main_force": 11.1}, {"name": "电网设备", "change_pct": 1.58, "main_force": 5.8}, {"name": "有色金属", "change_pct": 1.32, "main_force": 5.4}, {"name": "MLCC", "change_pct": 1.33, "main_force": 2.9}, {"name": "机器人概念", "change_pct": 0.94, "main_force": 0.4}, {"name": "银行", "change_pct": 0.35, "main_force": -1.9}, {"name": "创新药", "change_pct": 1.59, "main_force": -5.3}]};
 historyData['20261209'] = {"date": "20261209", "time": "1500", "timestamp": "2026-12-09T15:00:07.933662", "wind_fund": {"机构": 13731539401.0, "大户": -7423854142.0, "中户": -20033148588.0, "散户": -18487094054.0}, "concepts": [{"name": "电网设备", "change_pct": -0.13, "main_force": 0.9}, {"name": "机器人概念", "change_pct": -0.7, "main_force": -2.7}, {"name": "半导体概念", "change_pct": -0.44, "main_force": -3.8}, {"name": "半导体材料", "change_pct": -0.44, "main_force": -4.6}, {"name": "银行", "change_pct": -0.01, "main_force": -7.7}, {"name": "存储芯片", "change_pct": -0.59, "main_force": -8.0}, {"name": "有色金属", "change_pct": -1.31, "main_force": -12.7}, {"name": "MLCC", "change_pct": -2.24, "main_force": -13.0}, {"name": "先进封装", "change_pct": -0.75, "main_force": -16.2}, {"name": "创新药", "change_pct": -1.49, "main_force": -22.5}, {"name": "算力概念", "change_pct": -1.5, "main_force": -40.5}, {"name": "AI应用", "change_pct": -1.24, "main_force": -41.0}, {"name": "PCB", "change_pct": -1.63, "main_force": -54.0}, {"name": "光通信", "change_pct": -1.48, "main_force": -56.6}]};
 historyData['20261208'] = {"date": "20261208", "time": "1500", "timestamp": "2026-12-08T15:00:06.440079", "wind_fund": {"机构": 29557284521.0, "大户": 37615741654.0, "中户": 18703210751.0, "散户": 8824395779.0}, "concepts": [{"name": "半导体概念", "change_pct": 4.84, "main_force": 101.6}, {"name": "先进封装", "change_pct": 4.06, "main_force": 57.9}, {"name": "有色金属", "change_pct": 4.77, "main_force": 50.2}, {"name": "光通信", "change_pct": 3.6, "main_force": 48.8}, {"name": "存储芯片", "change_pct": 3.83, "main_force": 45.3}, {"name": "算力概念", "change_pct": 3.22, "main_force": 44.8}, {"name": "PCB", "change_pct": 3.93, "main_force": 23.9}, {"name": "AI应用", "change_pct": 3.38, "main_force": 21.7}, {"name": "创新药", "change_pct": 3.01, "main_force": 13.8}, {"name": "机器人概念", "change_pct": 6.24, "main_force": 7.3}, {"name": "半导体材料", "change_pct": 5.0, "main_force": 6.6}, {"name": "MLCC", "change_pct": 4.09, "main_force": 4.9}, {"name": "电网设备", "change_pct": 3.13, "main_force": 0.6}, {"name": "银行", "change_pct": -0.25, "main_force": -18.0}]};
 historyData['20261207'] = {"date": "20261207", "time": "1500", "timestamp": "2026-12-07T15:00:06.754838", "wind_fund": {"机构": 0, "大户": 0, "中户": 0, "散户": 0}, "concepts": [{"name": "机器人概念", "change_pct": -3.9, "main_force": -1.2}, {"name": "电网设备", "change_pct": -1.7, "main_force": -3.3}, {"name": "创新药", "change_pct": -0.24, "main_force": -3.7}, {"name": "有色金属", "change_pct": -1.02, "main_force": -6.4}, {"name": "MLCC", "change_pct": -3.24, "main_force": -6.5}, {"name": "银行", "change_pct": -0.18, "main_force": -8.0}, {"name": "半导体材料", "change_pct": -4.47, "main_force": -8.6}, {"name": "先进封装", "change_pct": -3.85, "main_force": -36.4}, {"name": "AI应用", "change_pct": -1.7, "main_force": -51.6}, {"name": "存储芯片", "change_pct": -3.62, "main_force": -69.2}, {"name": "半导体概念", "change_pct": -3.83, "main_force": -82.4}, {"name": "PCB", "change_pct": -4.19, "main_force": -92.9}, {"name": "光通信", "change_pct": -4.25, "main_force": -124.3}, {"name": "算力概念", "change_pct": -2.09, "main_force": -126.1}]};
-historyData['20261211'] = {"date": "20261211", "time": "0934", "timestamp": "2026-12-11T09:34:05.742064", "wind_fund": {"机构": 1203532637.0, "大户": 644154361.0, "中户": 1073917409.0, "散户": 235139081.0}, "concepts": [{"name": "银行", "change_pct": -0.08, "main_force": -0.0}, {"name": "机器人概念", "change_pct": -2.27, "main_force": -1.0}, {"name": "电网设备", "change_pct": -1.66, "main_force": -1.0}, {"name": "创新药", "change_pct": -1.43, "main_force": -1.4}, {"name": "半导体材料", "change_pct": -3.63, "main_force": -1.7}, {"name": "MLCC", "change_pct": -3.12, "main_force": -2.3}, {"name": "AI应用", "change_pct": -1.44, "main_force": -5.9}, {"name": "有色金属", "change_pct": -2.94, "main_force": -9.1}, {"name": "先进封装", "change_pct": -3.33, "main_force": -9.8}, {"name": "PCB", "change_pct": -3.14, "main_force": -11.5}, {"name": "存储芯片", "change_pct": -3.48, "main_force": -15.5}, {"name": "半导体概念", "change_pct": -3.31, "main_force": -16.2}, {"name": "算力概念", "change_pct": -2.01, "main_force": -18.0}, {"name": "光通信", "change_pct": -3.77, "main_force": -19.5}]};
+historyData['20261211'] = {"date": "20261211", "time": "0936", "timestamp": "2026-12-11T09:36:07.196646", "wind_fund": {"机构": -343019358.0, "大户": -1491880096.0, "中户": -518032003.0, "散户": -574159849.0}, "concepts": [{"name": "银行", "change_pct": -0.08, "main_force": -0.0}, {"name": "机器人概念", "change_pct": -2.27, "main_force": -1.0}, {"name": "电网设备", "change_pct": -1.66, "main_force": -1.0}, {"name": "创新药", "change_pct": -1.43, "main_force": -1.4}, {"name": "半导体材料", "change_pct": -3.63, "main_force": -1.7}, {"name": "MLCC", "change_pct": -3.12, "main_force": -2.3}, {"name": "AI应用", "change_pct": -1.44, "main_force": -5.9}, {"name": "有色金属", "change_pct": -2.94, "main_force": -9.1}, {"name": "先进封装", "change_pct": -3.33, "main_force": -9.8}, {"name": "PCB", "change_pct": -3.14, "main_force": -11.5}, {"name": "存储芯片", "change_pct": -3.48, "main_force": -15.5}, {"name": "半导体概念", "change_pct": -3.31, "main_force": -16.2}, {"name": "算力概念", "change_pct": -2.01, "main_force": -18.0}, {"name": "光通信", "change_pct": -3.77, "main_force": -19.5}]};
 
 let currentViewDate = '20261211';
 let isHistoryView = false;
